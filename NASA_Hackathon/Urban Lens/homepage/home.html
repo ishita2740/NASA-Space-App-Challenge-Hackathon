@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Lens: HomePage </title>
+    <link rel="icon" href="./assets/urbanLogo.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+    <div id="logo">
+        <img src="./assets/urbanLogo.jpg" alt="" height="150px">
+        <h1 id="h1">URBAN LENS</h1>
+        <p id="p">Plan smarter cities using data-driven insights for healthier communities — with Urban Lens.</p>
+    </div>
+
+
+    <div class="dropdown">
+            <div class="place">
+                <select name="country" id="country">
+                    <center><option value="country">Select country</option></center>
+                    <option value="India">India</option>
+                    <option value="Unites States of America">Unites States of America</option>
+                </select>
+                <select name="city" id="city">
+                   <center><option value="city">Select City</option></center>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Chandigarh">Chandigarh</option>
+                    <option value="New York">New York</option>
+                </select>
+            </div>
+
+            <div class="issue">
+                <select name="issue" id="issue">
+                    <center><option value="issue">Select issue</option></center>
+                    <option value="Air">Air quality & pollution</option>
+                    <option value="Hear">Urban heat Island</option>
+                    <option value="Green">Green Cover & Land used</option>
+                    <option value="Waste">Waste & Resources</option>
+                </select>
+            </div>
+
+    </div>
+
+    <div class="submit-container">
+    <button id="submitBtn">Submit</button>
+  </div>
+
+
+    <script src="home.js"></script>
+</body>
+
+</html>
